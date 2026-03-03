@@ -1,4 +1,5 @@
-import Header from '../header/header'
+import Header from '../../layout/header/header'
+import Main from '../main/Main'
 import './App.css'
 
 function App() {
@@ -6,6 +7,7 @@ function App() {
   return (
     <>
     <Header/>
+    <Main/>
     </>
   )
 }
